@@ -1,6 +1,6 @@
 # 5mok · Play Console 상세 설문 답변
 
-> **제출 후보** 로비에서 ♡ 개발자 응원하기를 열 수 있습니다. 후원은 혜택이 없는 선택형 Google Play 일회성 인앱 구매입니다. 로비 진입·복귀 시 상품과 미완료 주문을 조회하며 승인된 주문의 구매 토큰을 Google Play에 보내 소비 처리합니다. 대기 중에는 소비하지 않습니다. 미성년자는 보호자와 함께 확인해 주세요. [이용약관](https://feboriq.github.io/document/fivemok/policy/terms/)
+> **개발 버전** 인앱 구매 없음. 성인 또는 보호자가 계산 문제를 풀고 ‘Fairy 열기’를 누르면 외부 브라우저에서 자발적으로 후원할 수 있습니다. 디지털 혜택은 없습니다. 이전 서명본은 아래 변경 사항의 배포 근거가 아닙니다. [이용약관](https://feboriq.github.io/document/fivemok/policy/terms/)
 
 `com.feboriq.fivemok` · [기본 신고서와 빌드 식별값](play-console.md) · [개인정보처리방침](privacy-policy.ko.md)
 
@@ -27,17 +27,17 @@
 
 **심사용 영문 설명**
 
-> No login, subscription or test account is required. Enter Player as your local nickname. Select 친선경기 (friendly match) and choose a difficulty. Place a stone on an empty intersection and wait for the computer to respond. Select 급수경기 for a ranked game against the computer. All records stay on this device.
+> No login, subscription or test account is required. Enter Player as your local nickname. Select 친선경기 (friendly match) and choose a difficulty. Place a stone on an empty intersection and wait for the computer to respond. Select 급수경기 for a ranked game against the computer. All records stay on this device. Support is optional. An adult can solve the prompt and tap “Fairy 열기” to open Fairy in an external browser. No benefits are provided.
 
 ## 데이터 보안
 
-대국 기록은 로컬에서 처리합니다. 결제 관련 항목은 활성 트랙 전체의 SDK 동작과 Google Play 데이터 보안 정의에 따라 최종 확인합니다. 앱 밖에서 사용자가 별도로 보내는 지원 이메일은 앱의 자동 전송에 포함하지 않습니다.
+대국 기록은 로컬에서 처리합니다. 이전 버전을 포함한 활성 트랙 전체를 기준으로 신고합니다. 앱 밖에서 사용자가 별도로 보내는 지원 이메일은 앱의 자동 전송에 포함하지 않습니다.
 
 | 데이터 유형 | 기기 내 처리 및 판단 근거 | 수집 / 공유 |
 | --- | --- | --- |
 | 위치 | 정확한 위치와 대략적 위치 모두 사용하지 않음 | 없음 / 없음 |
 | 개인 정보 | 사용자가 정한 표시명만 로컬 전적에 사용 | 없음 / 없음 |
-| 금융 정보 | 카드 정보는 Google Play가 관리. 앱에서 구매 내역 조회 및 토큰 소비 요청 | 구매 내역 및 서비스 제공자 예외 확인 |
+| 금융 정보 | 앱에서 구매 내역 조회 및 구매 토큰 처리 없음 | 이전 활성 트랙 별도 확인 |
 | 건강 및 피트니스 | 건강 정보와 운동 기록 처리 없음 | 없음 / 없음 |
 | 메시지 | 이메일·문자·채팅을 읽지 않음 | 없음 / 없음 |
 | 사진 및 동영상 | 미디어 보관함 접근 없음 | 없음 / 없음 |
@@ -47,10 +47,10 @@
 | 연락처 | 주소록 접근 없음 | 없음 / 없음 |
 | 앱 활동 | 대국 수순·결과·설정을 기기에서만 처리 | 없음 / 없음 |
 | 웹 탐색 | 방문 기록 접근 없음 | 없음 / 없음 |
-| 앱 정보 및 성능 | 자체 분석 서비스 없음 | 결제 SDK 진단 확인 |
-| 기기 또는 기타 ID | 광고 ID 권한 없음 | 결제 SDK 식별자 확인 |
+| 앱 정보 및 성능 | 자체 분석 서비스 없음 | 이전 활성 트랙 확인 |
+| 기기 또는 기타 ID | 광고 ID 권한 없음 | 이전 활성 트랙 확인 |
 
-- **후속 문항** — 상품 자동 조회와 사용자가 선택하는 구매를 구분해 전송 데이터, 목적, 필수 여부, 임시 처리와 암호화를 검증한 뒤 신고합니다. 독립 보안 검토 인증을 주장하지 않습니다.
+- **후속 문항** — 이전 활성 트랙에 남은 Google Play 구매 내역과 진단 항목을 구분해 검토합니다.
 - **계정 생성 방법** — 앱에서 계정을 만들 수 없음. 외부 계정 로그인도 없음. 계정 삭제 웹 주소는 해당 없음.
 - **데이터 삭제** — 서버에 보유한 앱 기록이 없어 별도 서버 삭제 요청 페이지가 없습니다. 게임 종료 후 캐시 삭제로 전적과 경기를, 저장공간 삭제로 소리 설정까지 지울 수 있습니다. Google Play 주문 내역은 별도로 관리됩니다.
 
@@ -65,7 +65,7 @@
 | 술·담배·약물, 범죄 조장 | 모두 없음 |
 | 현금 도박, 모의 도박, 경품, 유료 무작위 상품 | 모두 없음 |
 | 사용자 교류, 이용자 공개 콘텐츠, 위치 공유 | 모두 없음 |
-| 디지털 구매, 구독, 광고 | 일회성 후원 제공. 구독 및 광고 없음 |
+| 디지털 구매, 구독, 광고 | 없음. Fairy 후원은 선택 사항이며 혜택 없음 |
 | 무제한 인터넷 접근, 웹 브라우저, 온라인 콘텐츠 피드 | 없음. 로컬 컴퓨터 대전만 제공 |
 
 ## 기타 선언과 조건부 양식

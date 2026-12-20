@@ -1,6 +1,6 @@
 # AutoRun · Play Console 상세 설문 답변
 
-> **후원 포함 제출 후보** 설정 화면 진입과 복귀 시 Google Play 상품과 미완료 주문을 조회합니다. 사용자가 선택한 일회성 구매만 결제하며 승인된 주문의 구매 토큰은 소비 처리에 사용합니다. 후원에 따른 혜택은 없습니다. [이용약관](https://feboriq.github.io/document/autorun/policy/terms/)
+> **개발 버전** 인앱 구매 없음. 성인 또는 보호자가 계산 문제를 풀고 ‘Fairy 열기’를 누르면 외부 브라우저에서 자발적으로 후원할 수 있습니다. 디지털 혜택은 없습니다. 이전 서명본은 아래 변경 사항의 배포 근거가 아닙니다. [이용약관](https://feboriq.github.io/document/autorun/policy/terms/)
 
 `com.feboriq.autorun` · [기본 신고서와 빌드 식별값](play-console.md) · [개인정보처리방침](privacy-policy.ko.md)
 
@@ -22,7 +22,7 @@
 
 **심사용 영문 설명**
 
-> No account or subscription is required. Review the app list disclosure and tap “동의하고 시작” to proceed. Select a launchable app, enable charging, tap “저장” (Save) and connect a charger for at least three seconds. For Bluetooth, pair a device in Android first, enable the Bluetooth condition, review the disclosure, tap “동의하고 계속”, grant Nearby devices access if prompted, select the device, tap “저장” and reconnect it. To test startup, enable the boot rule, tap “저장”, restart and unlock the device. Check launch delay and cooldown settings. Android background restrictions can prevent the selected app from opening.
+> No account or subscription is required. Review the app list disclosure and tap “동의하고 시작” to proceed. Select a launchable app, enable charging, tap “저장” (Save) and connect a charger for at least three seconds. For Bluetooth, pair a device in Android first, enable the Bluetooth condition, review the disclosure, tap “동의하고 계속”, grant Nearby devices access if prompted, select the device, tap “저장” and reconnect it. To test startup, enable the boot rule, tap “저장”, restart and unlock the device. Check launch delay and cooldown settings. Android background restrictions can prevent the selected app from opening. Support is optional. An adult can solve the prompt and tap “Fairy 열기” to open Fairy in an external browser. No benefits are provided.
 
 ## 데이터 보안
 
@@ -32,7 +32,7 @@
 | --- | --- | --- |
 | 위치 | 정확한 위치와 대략적 위치 모두 사용하지 않음 | 없음 / 없음 |
 | 개인 정보 | 이름, 이메일, 계정 ID를 요구하지 않음 | 없음 / 없음 |
-| 금융 정보 | 카드 정보는 Google Play에서 직접 처리. 앱은 구매 상태를 조회하고 승인된 토큰을 소비 | 구매 내역 및 서비스 제공자 예외 확인 |
+| 금융 정보 | 앱에서 구매 내역 조회 및 구매 토큰 처리 없음 | 이전 활성 트랙 별도 확인 |
 | 건강 및 피트니스 | 건강 정보와 운동 기록 처리 없음 | 없음 / 없음 |
 | 메시지 | 이메일·문자·채팅을 읽지 않음 | 없음 / 없음 |
 | 사진 및 동영상 | 미디어 보관함 접근 없음 | 없음 / 없음 |
@@ -42,10 +42,10 @@
 | 연락처 | 주소록 접근 없음 | 없음 / 없음 |
 | 앱 활동 | 실행 가능한 설치 앱, 앱 검색, 규칙 및 요청 기록을 기기에서만 처리 | 없음 / 없음 |
 | 웹 탐색 | 방문 기록 접근 없음 | 없음 / 없음 |
-| 앱 정보 및 성능 | 자체 분석 SDK 없음 | 결제 SDK 진단 확인 |
+| 앱 정보 및 성능 | 자체 분석 SDK 없음 | 이전 활성 트랙 확인 |
 | 기기 또는 기타 ID | 페어링 주소와 설치별 난수로 만든 가명값은 로컬 매칭에만 사용 | 없음 / 없음 |
 
-- **후속 문항** — Google Play 결제와 관련된 수집 목적, 필수·선택 수집, 임시 처리, 전송 중 암호화 여부를 확인합니다. 독립 보안 검토 인증을 주장하지 않습니다.
+- **후속 문항** — 이전 활성 트랙에 남은 Google Play 구매 내역과 진단 항목을 구분해 검토합니다.
 - **계정 생성 방법** — 앱에서 계정을 만들 수 없음. 외부 계정 로그인도 없음. 계정 삭제 웹 주소는 해당 없음.
 - **데이터 삭제** — 서버에 보유한 앱 기록이 없어 별도 서버 삭제 요청 페이지가 없습니다. 선택한 앱의 삭제를 AutoRun이 확인하면 해당 규칙을 지우며, 저장공간 삭제로 모든 로컬 기록을 지웁니다. 권한 철회만으로 설정이 지워지지는 않습니다.
 
@@ -60,7 +60,7 @@
 | 술·담배·약물, 범죄 조장 | 모두 없음 |
 | 현금 도박, 모의 도박, 경품, 유료 무작위 상품 | 모두 없음 |
 | 사용자 교류, 이용자 공개 콘텐츠, 위치 공유 | 모두 없음 |
-| 디지털 구매, 구독, 광고 | 선택형 일회성 인앱 구매 있음. 구독 및 광고 없음 |
+| 디지털 구매, 구독, 광고 | 없음. Fairy 후원은 선택 사항이며 혜택 없음 |
 | 무제한 인터넷 접근, 웹 브라우저, 온라인 콘텐츠 피드 | 없음. 다른 앱 실행 요청만 하며 대상 앱의 콘텐츠를 내장하지 않음 |
 
 ## 기타 선언과 조건부 양식
