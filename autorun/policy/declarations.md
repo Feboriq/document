@@ -1,6 +1,6 @@
 # AutoRun · Play Console 상세 설문 답변
 
-> **개발 버전** 인앱 구매 없음. 성인 또는 보호자가 계산 문제를 풀고 ‘Fairy 열기’를 누르면 외부 브라우저에서 자발적으로 후원할 수 있습니다. 디지털 혜택은 없습니다. 이전 서명본은 아래 변경 사항의 배포 근거가 아닙니다. [이용약관](https://feboriq.github.io/document/autorun/policy/terms/)
+> **최초 출시 후보** · 무료 앱으로 인앱 구매가 없습니다. 성인 또는 보호자가 계산 문제를 풀고 ‘Fairy 열기’를 누르면 외부 브라우저에서 자발적으로 후원할 수 있습니다. 후원 여부는 앱에 전달되지 않으며 모든 기능은 누구에게나 동일합니다. [이용약관](https://feboriq.github.io/document/autorun/policy/terms/)
 
 `com.feboriq.autorun` · [기본 신고서와 빌드 식별값](play-console.md) · [개인정보처리방침](privacy-policy.ko.md)
 
@@ -22,7 +22,7 @@
 
 **심사용 영문 설명**
 
-> No account or subscription is required. Review the app list disclosure and tap “동의하고 시작” to proceed. Select a launchable app, enable charging, tap “저장” (Save) and connect a charger for at least three seconds. For Bluetooth, pair a device in Android first, enable the Bluetooth condition, review the disclosure, tap “동의하고 계속”, grant Nearby devices access if prompted, select the device, tap “저장” and reconnect it. To test startup, enable the boot rule, tap “저장”, restart and unlock the device. Check launch delay and cooldown settings. Android background restrictions can prevent the selected app from opening. Support is optional. An adult can solve the prompt and tap “Fairy 열기” to open Fairy in an external browser. No benefits are provided.
+> No account or subscription is required. Review the app list disclosure and tap “동의하고 시작” to proceed. If prompted, select AutoRun in Android’s “Display over other apps” settings (다른 앱 위에 표시), allow access and return to the app. Select a launchable app, enable charging, tap “저장” (Save) and connect a charger for at least three seconds. For Bluetooth, pair a device in Android first, enable the Bluetooth condition, review the disclosure, tap “동의하고 계속”, grant Nearby devices access if prompted, select the device, tap “저장” and reconnect it. To test startup, enable the boot rule, tap “저장”, restart and unlock the device. Check launch delay and cooldown settings. Android background restrictions can prevent the selected app from opening. Support is optional. An adult can solve the prompt and tap “Fairy 열기” to open Fairy in an external browser. No benefits are provided.
 
 ## 데이터 보안
 
@@ -76,7 +76,7 @@
 | 생성형 AI | 생성형 콘텐츠 기능 없음 |
 | 블록체인·토큰 자산 | 발행, 판매, 획득 기능 없음 |
 | 민감 권한 | SMS·통화 기록, 전체 파일, 사진·영상, 백그라운드 위치, 접근성 서비스, VPN, 정확한 알람, 포그라운드 서비스, 전체 패키지 조회 권한 없음 |
-| 앱별 권한 | 부팅 완료 수신, 블루투스 연결 및 제한된 런처 조회. 기본 신고서에 사용 사유 기재 |
+| 앱별 권한 | 부팅 완료 수신, 블루투스 연결 및 제한된 런처 조회. 사용자가 지정한 조건에서 백그라운드 실행을 요청하려면 다른 앱 위에 표시(SYSTEM_ALERT_WINDOW) 특별 접근이 필요할 수 있음. 기본 신고서에 사용 사유 기재 |
 
 ## 참고 기준
 

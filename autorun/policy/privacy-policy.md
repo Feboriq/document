@@ -2,7 +2,7 @@
 
 [한국어 개인정보처리방침](privacy-policy.ko.md)
 
-FEBORIQ · `com.feboriq.autorun` · Effective December 20, 2026
+FEBORIQ · `com.feboriq.autorun` · Effective December 16, 2026 · External support notice updated December 20, 2026
 
 AutoRun asks Android to open apps you select, manually or when a rule matches. Rules can run in the background after startup, when charging starts or when a paired Bluetooth device connects. Android may delay or block a launch. AutoRun does not require an account.
 
@@ -15,6 +15,8 @@ AutoRun asks Android to open apps you select, manually or when a rule matches. R
 | Launch rules and device events | AutoRun checks startup and charging state. It saves enabled switches, triggers, order, delays, cooldowns, boot counters and recent request times to apply your choices and prevent duplicate requests. |
 
 ## Permissions and controls
+
+After you agree to app list access, AutoRun may open the Android “Display over other apps” settings. AutoRun uses this access to request background launches under your chosen conditions. It does not draw windows over other apps. You can allow or revoke access in Android settings at any time. Automatic launches may be restricted without it.
 
 Without app list consent, automatic launches stop. AutoRun stores both choices locally. In the app settings, withdraw Bluetooth consent alone or both consents. Saved rules can resume if you consent again. On Android 12 or later, allow **Nearby devices** to use Bluetooth rules. Older versions use the Android Bluetooth permission. You can decline and still use charging and startup rules. On supported devices, revoke permission in **Settings → Apps → AutoRun → Permissions**. Turning off a rule or revoking access stops that feature but can leave settings in place.
 
