@@ -1,8 +1,8 @@
 # 5mok (오목) · Google Play 신고서
 
-> **개발 버전** 인앱 구매 없음. 성인 또는 보호자가 계산 문제를 풀고 ‘Fairy 열기’를 누르면 외부 브라우저에서 자발적으로 후원할 수 있습니다. 디지털 혜택은 없습니다. 이전 서명본은 아래 변경 사항의 배포 근거가 아닙니다. [이용약관](https://feboriq.github.io/document/fivemok/policy/terms/)
+> **대한민국 프로덕션 제출 후보** 인앱 구매 없음. 성인 또는 보호자가 계산 문제를 풀고 ‘Fairy 열기’를 누르면 외부 브라우저에서 자발적으로 후원할 수 있습니다. 디지털 혜택은 없습니다. 서명 해시는 업로드할 파일을 식별합니다. 심사와 공개 여부는 Play Console에서 확인합니다. [이용약관](https://feboriq.github.io/document/fivemok/policy/terms/)
 
-이전 서명본은 2026년 12월 19일의 `com.feboriq.fivemok` 1.0.0 (2)입니다. 이전 AAB의 SHA-256은 `5196632ae3de6d16fd8a742919cbfcf7fbb4f0fcae69b1309ba447fe26272282`입니다.
+제출 후보는 `com.feboriq.fivemok` 1.0.0 (4)입니다. 후보 AAB의 SHA-256은 `76dd84b29a4bdb734254b1fc6f5c15def8cec5d13c0e74df2f086b5e81db7bdc`입니다.
 
 [상세 설문 답변 및 근거](declarations.md) · [한국어 방침](privacy-policy.ko.md)
 
@@ -16,7 +16,7 @@ https://feboriq.github.io/document/fivemok/policy/terms/
 
 ## 앱 콘텐츠
 
-| 항목 | 개발 버전의 입력안 |
+| 항목 | 제출 후보의 입력안 |
 | --- | --- |
 | 개인정보처리방침 | 위 한국어·영어 공개 주소를 입력합니다. [영문 원문](privacy-policy.md)도 확인합니다. |
 | 앱 액세스 | 모든 기능에 계정이나 유료 자격 없이 접근 가능. 닉네임은 로컬 표시 이름입니다. |
@@ -44,7 +44,7 @@ IARC 설문에서 **게임**을 선택합니다. 흑백 돌을 놓아 다섯 개
 ## 제출 직전 확인
 
 - [ ] [판매자 상태](../../common/trader-status.md)를 확인합니다. 판매자 앱에는 [이용약관](https://feboriq.github.io/document/fivemok/policy/terms/)의 주소를 등록합니다. 개인정보처리방침 주소와 구분합니다.
-- [ ] 위 해시는 이전 서명본의 이력입니다. Fairy 버전을 새로 서명한 뒤 버전과 SHA-256을 갱신하고 업로드할 파일과 대조합니다. 이미 사용한 버전 코드는 재사용하지 않습니다.
+- [ ] 업로드 직전에 위 패키지, 버전 코드와 SHA-256을 실제 서명 파일과 대조합니다. 이미 사용한 버전 코드는 재사용하지 않습니다.
 
 - [ ] 모든 활성 트랙의 앱과 SDK가 위 응답과 일치하는지 확인합니다. 전송이 추가되면 데이터 유형, 목적, 공유 대상과 암호화 응답을 다시 작성합니다.
 - [ ] 로그인·지역 제한 없이 열리는 읽기 전용 HTML 페이지를 앱 내부와 Play Console 양쪽에서 확인합니다. 지원 이메일은 kjuns1@naver.com입니다.
