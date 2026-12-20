@@ -2,7 +2,7 @@
 
 > **대한민국 프로덕션 제출 후보** 인앱 구매 없음. 성인 또는 보호자가 계산 문제를 풀고 ‘Fairy 열기’를 누르면 외부 브라우저에서 자발적으로 후원할 수 있습니다. 디지털 혜택은 없습니다. 서명 해시는 업로드할 파일을 식별합니다. 심사와 공개 여부는 Play Console에서 확인합니다. [이용약관](https://feboriq.github.io/document/fivemok/policy/terms/)
 
-제출 후보는 `com.feboriq.fivemok` 1.0.0 (3)입니다. 후보 AAB의 SHA-256은 `e11101ec68962df084905b3c3decb8f29041275bb851986be26c3648aba4a6c6`입니다.
+제출 후보는 `com.feboriq.fivemok` 1.0.0 (4)입니다. 후보 AAB의 SHA-256은 `76dd84b29a4bdb734254b1fc6f5c15def8cec5d13c0e74df2f086b5e81db7bdc`입니다.
 
 [상세 설문 답변 및 근거](declarations.md) · [한국어 방침](privacy-policy.ko.md)
 
