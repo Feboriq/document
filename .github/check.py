@@ -39,6 +39,16 @@ apps = {path.parent.name for path in root.glob("*/policy") if path.is_dir()}
 builder = runpy.run_path(str(root / ".github/catalog.py"))
 cards = builder["catalog"]()
 require({c["id"] for c in cards} == apps, "Every published policy requires a reviewed card and vice versa")
+for card in cards:
+    app = card["id"]
+    intro = (root / app / "intro/index.html").read_text()
+    store = "https://play.google.com/store/apps/details?id="
+    links = re.findall(r'<a\b[^>]*\bhref="(https://play\.google\.com/[^"]+)"', intro)
+    expected = [store + card["play"]] if card["play"] else []
+    require(links == expected, f"Check Google Play destination in {app}/intro")
+    if expected:
+        require("Google Play에서 다운로드" in intro, f"Missing download label for {app}")
+
 home = builder["directory"](cards)
 runpy.run_path(str(root / ".github/test_catalog.py"))["test"]()
 require("(https://feboriq.github.io/document/)" in index, "Missing brand homepage")
